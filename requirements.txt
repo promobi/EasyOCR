@@ -5,7 +5,7 @@ scipy
 numpy
 Pillow
 scikit-image
-python-bidi
+# python-bidi
 PyYAML
 Shapely
 pyclipper
